@@ -3,8 +3,6 @@ const app = express();
 
 app.use(express.json());
 
-app.get("/api/v1/health", (req, res) => {
-  res.json({ status: "OK" });
-});
+app.use("/api/v1/countries", require("./routes/country.routes"));
 
 module.exports = app;
